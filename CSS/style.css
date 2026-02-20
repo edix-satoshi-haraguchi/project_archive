@@ -316,24 +316,39 @@ a:hover { color: var(--black); }
   margin-bottom: 0;
 }
 
-/* --- ASCII Diagram --- */
 .ascii-diagram {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-  font-size: 13px;
-  line-height: 1.5;
-  white-space: pre;
   overflow-x: auto;
-  color: var(--text);
 }
 
-/* --- Code Block --- */
-.code-block {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+.ascii-diagram pre {
+  font-family: 'Courier New', Courier, monospace;
+  white-space: pre;
   font-size: 13px;
-  line-height: 1.7;
-  white-space: pre-wrap;
+  line-height: 1.4;
+  margin: 0;
   overflow-x: auto;
-  color: var(--text);
+}
+
+.code-block {
+  overflow-x: auto;
+}
+
+.code-block pre {
+  font-family: 'Courier New', Courier, monospace;
+  white-space: pre;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  overflow-x: auto;
+}
+
+.code-block .comment {
+  color: #6a9955;
+}
+
+.code-block .keyword {
+  color: #569cd6;
+  font-weight: bold;
 }
 
 /* --- Prompt Box (Gemini Style) --- */
